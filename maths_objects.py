@@ -1,7 +1,7 @@
 import maths
 
 # Create an instance of the Maths class
-math_instance = maths.Maths(10, 5, 3)
+math_instance = maths.Maths(20, 5, 3)
 
 # Call the methods
 print(math_instance.add())        # Output: 18
